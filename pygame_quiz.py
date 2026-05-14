@@ -13,6 +13,8 @@ velocidad = 30
 arboles_x = [100, 350, 600]
 ancho_arbol = 30
 
+negro = (0, 0, 0)
+
 
 nubes = [
     [50, 100],
@@ -162,6 +164,9 @@ while corriendo:
     for particula in humo_particulas:
         pygame.draw.circle(ventana, (220, 220, 220), (int(particula[0]), int(particula[1])), int(particula[2]))
 
+    texto = pygame.font.SysFont("Arial", 35, True, True)
+    texto_renderizado = texto.render("JUAN MANUEL", True, negro)
+    ventana.blit(texto_renderizado, (240, 350))
 
 
     pygame.display.flip()
