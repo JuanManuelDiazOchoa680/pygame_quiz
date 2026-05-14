@@ -1,2 +1,2 @@
 # pygame_quiz
-coito
+programa en pygame para crear una animacion sencilla
